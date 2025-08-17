@@ -1,0 +1,116 @@
+body {
+    font-family: 'Source Code Pro' , monospace;
+    margin: 0;
+    padding: 0;
+    background-color: #ECE2D0;
+    color: #000000;
+    line-height: 1.5;
+}
+
+header {
+    font-family:'IBM Plex Mono' , monospace;
+    background-color: #531CB3;
+    color: #ECE2D0;
+    padding: 1rem;
+}
+
+.full-width-banner {
+    display: block;
+    width: 100%;
+    background-color: aliceblue;
+    text-align: center;
+    padding: 1rem;
+    font-family: 'IMB Plex Mono' , monospace;
+    font-size: 1.3rem;
+    color: #000
+}
+
+
+main {
+    max-width: 50em;
+    margin: 2rem auto;
+    padding: 0 1 rem;
+    text-align: left;
+}
+
+.float-img {
+    float: right;
+    margin: 0 0 1rem 1 rem;
+    max-width: 300px;
+        border: 3px solid #5b3a29;
+}
+
+footer {
+    background-color: #531CB3;
+    color: #fdf3e7;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+.home-page {
+    text-align: left;
+    margin: 2rem auto;
+}
+
+
+.top-nav {
+    display: block;
+}
+
+.top-nav a {
+    display: block;
+    width: 100%;
+    font-family: 'IMB Plex Mono' , monospace;
+   font-size: 1.3rem;
+    color: #000000;
+    text-decoration: none;
+    background-color: aliceblue;
+        padding: 1rem;
+    border-radius: 0;
+    text-align: center;
+}
+
+.profile-pic {
+    display: block;
+    margin: 1rem auto;
+    max-width: 300px;
+    height: auto;
+}
+
+.lab1photo {
+    display: block;
+    width: 400px;
+    height: auto;
+}
+
+.project1photo {
+    display: block;
+    width: 700px;
+    height: auto;
+}
+
+.lab3photo {
+    display: block;
+    width: 700px;
+    height: auto;
+}
+
+.project2photo {
+    display: block;
+    width: 700px;
+    height: auto;
+}
+
+.project3photo {
+    display: block;
+    width: 700px;
+    height: auto;
+}
+
+.project4photo {
+    display: block;
+    width: 700px;
+    height: auto;
+}
